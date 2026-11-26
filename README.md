@@ -9,7 +9,7 @@
   </p>
 
   <p>
-    <sub>Based in Kottawa, Sri Lanka Â· IT Undergraduate @ SLIIT Â· Open to Software Engineering Internships &amp; Collaborations</sub>
+    <sub>Based in Kottawa, Sri Lanka · IT Undergraduate @ SLIIT · Open to Software Engineering Internships &amp; Collaborations</sub>
   </p>
 
 </div>
@@ -18,9 +18,9 @@
 
 ### Focus Areas
 
-- **AI & Multimodal Desktop Systems** â€” Voice and vision desktop agents, Gemini Live & OpenAI integrations, and always-on-top system overlays ([Jarvis-AI](https://github.com/Sh3hann/Jarvis-AI), [ORBIT](https://github.com/Sh3hann/ORBIT-dynamic-Island)).
-- **Full-Stack Web Platforms** â€” End-to-end applications built with React, Next.js, TypeScript, Node.js/Express, and Django REST ([AutoAid-AI](https://github.com/Sh3hann/AutoAid-AI), [CareerPilot AI](https://github.com/Sh3hann/Careerpilot-AI), [TutorHub](https://github.com/Sh3hann/Tutor-Booking-System), [MediCore HMS](https://github.com/Sh3hann/Hospital-Management-System), [MI Net Growth](https://github.com/Sh3hann/mi-net-growth)).
-- **Distributed Backends & APIs** â€” Java 21 Spring Boot microservices, JWT/RBAC security, MongoDB, PostgreSQL, MySQL, and GitHub Actions CI ([RideLink-Backend](https://github.com/Sh3hann/RideLink-Backend)).
+- **AI & Multimodal Desktop Systems** — Voice and vision desktop agents, Gemini Live & OpenAI integrations, and always-on-top system overlays ([Jarvis-AI](https://github.com/Sh3hann/Jarvis-AI), [ORBIT](https://github.com/Sh3hann/ORBIT-dynamic-Island)).
+- **Full-Stack Web Platforms** — End-to-end applications built with React, Next.js, TypeScript, Node.js/Express, and Django REST ([AutoAid-AI](https://github.com/Sh3hann/AutoAid-AI), [CareerPilot AI](https://github.com/Sh3hann/Careerpilot-AI), [TutorHub](https://github.com/Sh3hann/Tutor-Booking-System), [MediCore HMS](https://github.com/Sh3hann/Hospital-Management-System), [MI Net Growth](https://github.com/Sh3hann/mi-net-growth)).
+- **Distributed Backends & APIs** — Java 21 Spring Boot microservices, JWT/RBAC security, MongoDB, PostgreSQL, MySQL, and GitHub Actions CI ([RideLink-Backend](https://github.com/Sh3hann/RideLink-Backend)).
 
 ---
 
@@ -28,14 +28,14 @@
 
 | Project | Stack | Technical Highlight | Links |
 | :--- | :--- | :--- | :--- |
-| **ORBIT** | Electron Â· React Â· Vite Â· PowerShell | Windows &amp; macOS Dynamic Island overlay with synced lyrics, notifications, Bluetooth &amp; system monitor | [Code](https://github.com/Sh3hann/ORBIT-dynamic-Island) Â· [Live](https://sh3hann.github.io/ORBIT-dynamic-Island/) |
-| **Jarvis AI** | Python Â· PyQt/QML Â· Gemini Live Â· SQLite | Autonomous multimodal desktop AI layer with wake word, vision, hierarchical memory &amp; security gate | [Code](https://github.com/Sh3hann/Jarvis-AI) |
-| **AutoAid AI** | Next.js 16 Â· TypeScript Â· Tailwind Â· Gemini | Vehicle symptom diagnostics, OBD-II fault decoder, warning light guide &amp; local fallback engine | [Code](https://github.com/Sh3hann/AutoAid-AI) |
-| **CareerPilot AI** | Next.js 16 Â· TypeScript Â· OpenAI Â· MongoDB | ATS CV builder, portfolio generator, resume auditor &amp; technical interview simulator | [Code](https://github.com/Sh3hann/Careerpilot-AI) |
-| **TutorHub** | React Â· TypeScript Â· Express Â· MongoDB Â· Socket.IO | Multi-role tutoring marketplace with real-time chat, bookings, institutes &amp; AI assistant | [Code](https://github.com/Sh3hann/Tutor-Booking-System) Â· [Live](https://tutor-booking-system-eight.vercel.app) |
-| **MediCore HMS** | Node.js Â· Express Â· MySQL Â· Vanilla JS SPA | Hospital &amp; EHR operations portal with 8 RBAC roles, audit trails &amp; scheduled backups | [Code](https://github.com/Sh3hann/Hospital-Management-System) Â· [Live](https://hospital-management-system-green-eight.vercel.app) |
-| **RideLink Backend** | Java 21 Â· Spring Boot Â· OpenFeign Â· MongoDB | 4-microservice ride-dispatch backend with JWT auth, OpenAPI specs &amp; Maven CI | [Code](https://github.com/Sh3hann/RideLink-Backend) |
-| **MI Net Growth** | Django REST Â· PostgreSQL Â· React 19 Â· Tailwind | Enterprise growth-tier portal with sequential IDs, range overlap checks &amp; RBAC | [Code](https://github.com/Sh3hann/mi-net-growth) |
+| **ORBIT** | Electron · React · Vite · PowerShell | Windows &amp; macOS Dynamic Island overlay with synced lyrics, notifications, Bluetooth &amp; system monitor | [Code](https://github.com/Sh3hann/ORBIT-dynamic-Island) · [Live](https://sh3hann.github.io/ORBIT-dynamic-Island/) |
+| **Jarvis AI** | Python · PyQt/QML · Gemini Live · SQLite | Autonomous multimodal desktop AI layer with wake word, vision, hierarchical memory &amp; security gate | [Code](https://github.com/Sh3hann/Jarvis-AI) |
+| **AutoAid AI** | Next.js 16 · TypeScript · Tailwind · Gemini | Vehicle symptom diagnostics, OBD-II fault decoder, warning light guide &amp; local fallback engine | [Code](https://github.com/Sh3hann/AutoAid-AI) |
+| **CareerPilot AI** | Next.js 16 · TypeScript · OpenAI · MongoDB | ATS CV builder, portfolio generator, resume auditor &amp; technical interview simulator | [Code](https://github.com/Sh3hann/Careerpilot-AI) |
+| **TutorHub** | React · TypeScript · Express · MongoDB · Socket.IO | Multi-role tutoring marketplace with real-time chat, bookings, institutes &amp; AI assistant | [Code](https://github.com/Sh3hann/Tutor-Booking-System) · [Live](https://tutor-booking-system-eight.vercel.app) |
+| **MediCore HMS** | Node.js · Express · MySQL · Vanilla JS SPA | Hospital &amp; EHR operations portal with 8 RBAC roles, audit trails &amp; scheduled backups | [Code](https://github.com/Sh3hann/Hospital-Management-System) · [Live](https://hospital-management-system-green-eight.vercel.app) |
+| **RideLink Backend** | Java 21 · Spring Boot · OpenFeign · MongoDB | 4-microservice ride-dispatch backend with JWT auth, OpenAPI specs &amp; Maven CI | [Code](https://github.com/Sh3hann/RideLink-Backend) |
+| **MI Net Growth** | Django REST · PostgreSQL · React 19 · Tailwind | Enterprise growth-tier portal with sequential IDs, range overlap checks &amp; RBAC | [Code](https://github.com/Sh3hann/mi-net-growth) |
 
 ---
 
