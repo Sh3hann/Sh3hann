@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=200&section=header&text=Akil%20Shehan&fontSize=46&fontAlignY=35&desc=Full-Stack%20%26%20AI%20Systems%20Developer%20%7C%20IT%20Undergraduate%20%40%20SLIIT&descAlignY=55&descSize=16&fontColor=ffffff" width="100%" alt="Akil Shehan" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=200&section=header&text=Akil%20Shehan&fontSize=46&fontAlignY=35&desc=Full-Stack%20and%20AI%20Systems%20Developer%20%7C%20IT%20Undergraduate%20%40%20SLIIT&descAlignY=55&descSize=16&fontColor=ffffff" width="100%" alt="Akil Shehan" />
 
   <p>
     <a href="https://itzshehan.xyz/"><img src="https://img.shields.io/badge/Portfolio-itzshehan.xyz-f59e0b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
